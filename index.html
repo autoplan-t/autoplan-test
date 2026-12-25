@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="AutoPlan – gemeinsame Fahrzeugplanung">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/autoplan.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>AutoPlan</title>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div><div class="brand">AutoPlan</div><div class="muted small">Eure gemeinsame Fahrzeugplanung</div></div>
+      <button id="settingsBtn" class="icon-btn" aria-label="Profileinstellungen" aria-expanded="false">⚙</button>
+    </header>
+
+    <section id="settingsPanel" class="panel settings hidden">
+      <div class="section-title">Profile und Farben</div>
+      <div id="profileSettings"></div>
+      <p class="muted small">Änderungen werden auf diesem Gerät gespeichert. Profilwechsel ohne PIN.</p>
+      <div id="savedMessage" class="saved hidden">✓ Gespeichert</div>
+    </section>
+
+    <section class="section">
+      <div class="eyebrow">WER NUTZT DIE APP?</div>
+      <div id="profileButtons" class="profile-buttons"></div>
+    </section>
+
+    <section class="vehicle-tabs" aria-label="Fahrzeug auswählen">
+      <button data-vehicle="Auto 1" class="vehicle-tab active">🚘 <span id="vehicle1Name">Auto 1</span></button>
+      <button data-vehicle="Auto 2" class="vehicle-tab">🚗 <span id="vehicle2Name">Auto 2</span></button>
+    </section>
+
+    <section class="calendar-heading">
+      <div><div id="vehicleLabel" class="eyebrow">AUTO 1</div><h1 id="monthLabel">Kalender</h1></div>
+      <div class="view-tabs">
+        <button data-view="day">Tag</button>
+        <button data-view="week" class="active">Woche</button>
+      </div>
+    </section>
+
+    <div class="date-navigation">
+      <button id="prevBtn" class="icon-btn" aria-label="Vorheriger Zeitraum">‹</button>
+      <button id="todayBtn" class="today-btn">Heute</button>
+      <button id="nextBtn" class="icon-btn" aria-label="Nächster Zeitraum">›</button>
+    </div>
+
+    <section id="days" class="days" aria-label="Kalendertage"></section>
+
+    <section class="empty panel">
+      <div class="empty-icon">▦</div>
+      <h2>Noch keine Reservierungen</h2>
+      <p>Die Reservierungsfunktion kommt in Phase 2.</p>
+      <span class="muted small">Aktuelle Auswahl: <strong id="currentVehicle">Auto 1</strong></span>
+    </section>
+
+    <button class="primary-btn" disabled title="Wird in Phase 2 ergänzt">＋ Reservierung eintragen <span>Phase 2</span></button>
+    <footer>👥 Privater Familienkalender <span>·</span> <strong id="activeName">Ich</strong></footer>
+    <div id="installHint" class="install-hint hidden">Tipp: Im Browser-Menü „App installieren“ oder „Zum Startbildschirm hinzufügen“ auswählen.</div>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "AutoPlan – Fahrzeugplanung",
+  "short_name": "AutoPlan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "./icons/autoplan.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
